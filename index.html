@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Himalayan Frames | Photo Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">Himalayan Frames</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#photos">Photos</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="cart"><span class="cart-icon">✦</span> YOUR CART <span class="cart-pill" id="cart-count">0</span><span class="cart-divider">|</span><span id="cart-total">रु 0</span></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE PIECE OF NEPAL</p>
+        <h1>Stories worth<br><em>stopping for.</em></h1>
+        <p>Thoughtful photographs, captured close to home.<br>Find a view that feels like yours.</p>
+        <a class="button hero-button" href="#photos">Explore the collection <span>↗</span></a>
+        <div class="hero-note"><span class="note-dot"></span> 15 photographs · Made to be remembered</div>
+      </div>
+      <div class="hero-art" aria-label="A preview of the photo collection">
+        <div class="art-back"><img src="images/photo2.jpg" alt=""><span class="placeholder">YOUR PHOTO</span></div>
+        <div class="art-front"><img src="images/photo1.jpg" alt=""><span class="placeholder">YOUR PHOTO</span><span class="art-label">01 / THE HIMALAYAS</span></div>
+        <div class="art-stamp">MOMENTS<br>FROM NEPAL</div>
+      </div>
+    </section>
+
+    <section class="collection" id="photos">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Photos for sale</h2></div>
+        <p>Choose a photo and add it to your cart.</p>
+      </div>
+      <div class="photo-grid">
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo1.jpg" alt="Photo 1"><span class="placeholder">Add your photo 1</span></div><div class="photo-info"><div><h3>Mountain Morning</h3><p>Photo 01</p></div><strong>रु 1,200</strong></div><div class="card-actions"><button class="button add-button" data-price="1200">Add to cart</button><button class="button buy-button" data-price="1200">Buy now</button></div></article>
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo2.jpg" alt="Photo 2"><span class="placeholder">Add your photo 2</span></div><div class="photo-info"><div><h3>Quiet Lake</h3><p>Photo 02</p></div><strong>रु 900</strong></div><div class="card-actions"><button class="button add-button" data-price="900">Add to cart</button><button class="button buy-button" data-price="900">Buy now</button></div></article>
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo3.jpg" alt="Photo 3"><span class="placeholder">Add your photo 3</span></div><div class="photo-info"><div><h3>Old City Streets</h3><p>Photo 03</p></div><strong>रु 1,000</strong></div><div class="card-actions"><button class="button add-button" data-price="1000">Add to cart</button><button class="button buy-button" data-price="1000">Buy now</button></div></article>
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo4.jpg" alt="Photo 4"><span class="placeholder">Add your photo 4</span></div><div class="photo-info"><div><h3>Golden Fields</h3><p>Photo 04</p></div><strong>रु 800</strong></div><div class="card-actions"><button class="button add-button" data-price="800">Add to cart</button><button class="button buy-button" data-price="800">Buy now</button></div></article>
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo5.jpg" alt="Photo 5"><span class="placeholder">Add your photo 5</span></div><div class="photo-info"><div><h3>Forest Path</h3><p>Photo 05</p></div><strong>रु 1,100</strong></div><div class="card-actions"><button class="button add-button" data-price="1100">Add to cart</button><button class="button buy-button" data-price="1100">Buy now</button></div></article>
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo6.jpg" alt="Photo 6"><span class="placeholder">Add your photo 6</span></div><div class="photo-info"><div><h3>Clouds Above</h3><p>Photo 06</p></div><strong>रु 950</strong></div><div class="card-actions"><button class="button add-button" data-price="950">Add to cart</button><button class="button buy-button" data-price="950">Buy now</button></div></article>
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo7.jpg" alt="Photo 7"><span class="placeholder">Add your photo 7</span></div><div class="photo-info"><div><h3>Village Life</h3><p>Photo 07</p></div><strong>रु 750</strong></div><div class="card-actions"><button class="button add-button" data-price="750">Add to cart</button><button class="button buy-button" data-price="750">Buy now</button></div></article>
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo8.jpg" alt="Photo 8"><span class="placeholder">Add your photo 8</span></div><div class="photo-info"><div><h3>Prayer Flags</h3><p>Photo 08</p></div><strong>रु 850</strong></div><div class="card-actions"><button class="button add-button" data-price="850">Add to cart</button><button class="button buy-button" data-price="850">Buy now</button></div></article>
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo9.jpg" alt="Photo 9"><span class="placeholder">Add your photo 9</span></div><div class="photo-info"><div><h3>Riverside Calm</h3><p>Photo 09</p></div><strong>रु 1,050</strong></div><div class="card-actions"><button class="button add-button" data-price="1050">Add to cart</button><button class="button buy-button" data-price="1050">Buy now</button></div></article>
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo10.jpg" alt="Photo 10"><span class="placeholder">Add your photo 10</span></div><div class="photo-info"><div><h3>Sunset Peaks</h3><p>Photo 10</p></div><strong>रु 1,300</strong></div><div class="card-actions"><button class="button add-button" data-price="1300">Add to cart</button><button class="button buy-button" data-price="1300">Buy now</button></div></article>
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo11.jpg" alt="Photo 11"><span class="placeholder">Add your photo 11</span></div><div class="photo-info"><div><h3>Temple Details</h3><p>Photo 11</p></div><strong>रु 900</strong></div><div class="card-actions"><button class="button add-button" data-price="900">Add to cart</button><button class="button buy-button" data-price="900">Buy now</button></div></article>
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo12.jpg" alt="Photo 12"><span class="placeholder">Add your photo 12</span></div><div class="photo-info"><div><h3>Rainy Day</h3><p>Photo 12</p></div><strong>रु 700</strong></div><div class="card-actions"><button class="button add-button" data-price="700">Add to cart</button><button class="button buy-button" data-price="700">Buy now</button></div></article>
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo13.png" alt="Photo 13"><span class="placeholder">Add your photo 13</span></div><div class="photo-info"><div><h3>Wildflower Season</h3><p>Photo 13</p></div><strong>रु 850</strong></div><div class="card-actions"><button class="button add-button" data-price="850">Add to cart</button><button class="button buy-button" data-price="850">Buy now</button></div></article>
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo14.png" alt="Photo 14"><span class="placeholder">Add your photo 14</span></div><div class="photo-info"><div><h3>City at Dusk</h3><p>Photo 14</p></div><strong>रु 1,000</strong></div><div class="card-actions"><button class="button add-button" data-price="1000">Add to cart</button><button class="button buy-button" data-price="1000">Buy now</button></div></article>
+        <article class="photo-card"><div class="photo-frame"><img src="images/photo15.png" alt="Photo 15"><span class="placeholder">Add your photo 15</span></div><div class="photo-info"><div><h3>Hidden Trail</h3><p>Photo 15</p></div><strong>रु 950</strong></div><div class="card-actions"><button class="button add-button" data-price="950">Add to cart</button><button class="button buy-button" data-price="950">Buy now</button></div></article>
+      </div>
+    </section>
+
+    <section class="about" id="about"><p class="eyebrow">ABOUT THE SHOP</p><h2>Made for curious eyes.</h2><p>Himalayan Frames is a small student photo shop celebrating the places and moments around us. Pick a print you love and make your space your own.</p></section>
+  </main>
+  <div class="photo-modal" id="photo-modal" aria-hidden="true">
+    <button class="modal-close" id="close-photo" aria-label="Close full-size photo">×</button>
+    <img id="full-photo" src="" alt="Full-size photo">
+  </div>
+  <footer><span>HIMALAYAN FRAMES</span><span>Made with care, in Nepal · A student project</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
